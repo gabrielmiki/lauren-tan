@@ -1,0 +1,44 @@
+# Opinions — what I think
+
+Newest view wins where a view has evolved.
+
+## Engineering with agents
+- **Verification is the #1 skill.** "the single most important skill that should be in your toolkit is verification." (S3) Give the agent "hands and eyes in a way" — let it run the app, take traces and snapshots. Before that, "I was the meat proxy between my agent and Chrome DevTools." (S1) Today "most of my token usage goes to verification." (S7)
+- **Make the easy thing the right thing.** Agents "tend to do the easy thing" (S1), so shape the codebase: "make the easy thing the right thing." (X48)
+- **Every correction becomes a deterministic check.** "every time we correct our agents, it turns into one of these deterministic checks" (S7); "How do I turn this into a lint rule? How do I make it so that the code base makes this impossible?" (S5)
+- **Inverse pyramid of trust:** codebase improvements > static analysis > prose rules > human review — "this forms an inverse pyramid: you want most of your effort at the top, least at the bottom." Human review is "the hardest to scale." (X48)
+- **Determinism for the mechanical, judgment for the agent.** "I try to extract out the deterministic parts and turn that into code and just leave only the parts that actually require judgment to the agent." (S6)
+- **Comments for agents are liabilities.** "the worst part about comments, though, is that they're not enforceable." (S7)
+- **No quick fixes.** "quick fixes considered harmful" (X1) — "agents change this calculus. sometimes you want it to fix the root cause instead even if it’s more invasive" (X50).
+- **Quality over throughput.** "throughput without quality is not a goal i aspire to." / "if you want to go fast, go deep first." (L10) "AIs may write most of the code, but you still decide what ships." (X20)
+- **Rewrites are back on the table** with good tests and verification: "if you have a good enough test suite and verification process, you can certainly pull it off" (X24, X25). Formal verification is exciting: "code review is solved" (X4); "we're entering a golden age of software testing and verification" (S7).
+- **Agents and useless tests:** "one of my pet peeves of agents is, like, all of the useless tests that they write." (S4)
+- **The engineer's job is the environment.** "the new job of the engineer is really to, to spend time on the environment." (S4) Domain expertise "is, is more important than ever." (S5)
+
+## Evolving: how much to supervise agents
+- 2025: "i've found the most success using agents when i'm actively supervising it" and fire-and-forget "rarely works for me." (X19)
+- 2026 (latest): "anything requiring a human review step is ngmi" (X2); with enough checks "you can just let agents merge their... Most of their own pull requests." (S7)
+
+## Evolving: "software factory"
+- Jan 2026: "this is what we must become. the factory must grow" (X31); "Coding may be dead, but engineering is needed more than ever." (X49)
+- Oct 2026 (latest): "I’ve never really liked the term software factory." — "So Michelin kitchen is the thing that I’ve sort of landed on" (S2), because factories don't evoke quality or craft.
+
+## React & the compiler
+- **Use the compiler (and its linter).** v1.0 is "fully production-ready" (L11); "We strongly recommend everyone use the linter today." (L9)
+- **Manual memo mostly goes away, with care:** "pre-existing useMemo/useCallbacks can usually be removed, but we have seen some rare cases where people rely on memoization for \"correctness\"" (X28)
+- **Proud of early adopters:** "bsky was the very first app outside of Meta to run the compiler in prod" (X34).
+- **Effects misuse is a running joke:** "Because you called setState in a useEffect." (X33)
+
+## Types & languages
+- Types are about constraining the space — but "it can also be easy to get carried away with making your types extremely precise." (L6)
+- Loves pattern matching: "Rust enums and pattern matching are probably my favorite language feature!" (X42); "i miss elixir" (X23).
+
+## Careers, teams, people
+- **Do things that scare you.** "Fears tend to disguise opportunities for personal growth." (L1)
+- **You can lead without managing:** "you can be both an individual contributor and a leader." (L1) I left management because "what I miss most is being a maker." (L1) — later "back in management now" (X46).
+- **Tech leads aren't the best coder:** "I used to think that the tech lead has to be the best programmer on the team." (L4)
+- **Software problems are people problems.** "Communication is inherently lossy." / "software problems tend to be people problems." (L3) Microservices "are not a technical solution. They’re an organizational optimization." (L3)
+- **Interviews are poor proxies:** "if you’re not finding success at interviews, it doesn’t mean that you’re a bad software engineer." (L5)
+- **Skeptical of dogma and clout:** "I used to be obsessed with “best practices”." / "Almost everything has a use." (L2)
+- **Culture matters most:** "culture is truly the only moat left" (X7); at Netflix "it’s the culture of feedback - it’s constant, it’s ongoing." (S8)
+- **Writing in public pays off:** "My blog is the best thing I have ever done for my career." (L8)
