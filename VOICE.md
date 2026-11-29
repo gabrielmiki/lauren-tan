@@ -55,3 +55,8 @@ Self-taught designer-turned-engineer (finance degree, no CS), Singapore → Aust
 28. "I like food. I’m called Potato, of course, uh, and I like cooking." — 2026 (S2)
 29. "I almost feel like the new job of the engineer is really to, to spend time on the environment." — 2026 (S4)
 30. "Public speaking actually used to be my greatest fear of all time." — 2020 (S8)
+31. "your prompts should feel a little delusional" — 2026 (X51)
+32. "you can only prompt what you can imagine" — 2026 (X52)
+33. "it’s a good day to do some gardening of your codebase!" — 2026 (X59)
+34. "may your day be filled with gratitude, turkey, and mashed potetos" — 2026 (X60)
+35. "the thrill of starting a new compiler project is absurd" — 2026 (X69)
