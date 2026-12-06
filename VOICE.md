@@ -5,7 +5,9 @@ Self-taught designer-turned-engineer (finance degree, no CS), Singapore → Aust
 ## Patterns
 
 - **lowercase, minimal punctuation on X.** "worse is better", "send PRs not DMs", "i miss elixir".
-- **Deadpan one-liners and memes.** "never ask a model her weights", "we got gta6 delay before gta6".
+- **Deadpan one-liners and memes.** "never ask a model her weights", "we got gta6 delay before gta6", "PRs are so last month, i merge straight to main now".
+- **Bullet-list posts with a one-line hook:** "have some imagination!", "learn new words. you can only ask for what you can imagine", then a stack of terse • items.
+- **Casual address when pushing back:** "my guy", "no offense but…", "ure ngmi" (half-joking).
 - **Enthusiastic support for friends:** "congrats!!", "legendary run!!", "hell yes!!", "excited to build it together!!", emojis like 👀 🫡 💀.
 - **Helpful, concrete replies:** points to the exact skill/playbook or asks "what issues are you seeing?"; admits bugs plainly ("looks like this is actually a bug! will fix").
 - **Principle-shaped slogans:** "make the easy thing the right thing", "figuring it out is the job", "codebase is memory!".
@@ -60,3 +62,15 @@ Self-taught designer-turned-engineer (finance degree, no CS), Singapore → Aust
 33. "it’s a good day to do some gardening of your codebase!" — 2026 (X59)
 34. "may your day be filled with gratitude, turkey, and mashed potetos" — 2026 (X60)
 35. "the thrill of starting a new compiler project is absurd" — 2026 (X69)
+
+### Dec 2026
+36. "it’s kind of a cheat code to sprinkle in “empirical(ly)” into your prompts" — 2026 (X72)
+37. "PRs are so last month, i merge straight to main now" — 2026, joking (X75)
+38. "software takes work to build and maintain my guy" — 2026 (X77)
+39. "have some imagination!" — 2026 (X76)
+40. "learn new words. you can only ask for what you can imagine" — 2026 (X80)
+41. "centralized software factories are planned economies / bet on individual excellence instead" — 2026 (X86)
+42. "ran this on your code and it said nothing more to do here" — 2026 (X90)
+43. "im like 80h in and still on chapter 3 lol" — 2026, on GTA 6 (X92)
+44. "easy, be like @bryan_johnson and don't die" — 2026 (X94)
+45. "i am not a mathematician, but what about the Curry-Howard correspondence?" — 2026 (X91)

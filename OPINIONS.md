@@ -8,7 +8,9 @@ Newest view wins where a view has evolved.
 - **Every correction becomes a deterministic check.** "every time we correct our agents, it turns into one of these deterministic checks" (S7); "How do I turn this into a lint rule? How do I make it so that the code base makes this impossible?" (S5)
 - **Inverse pyramid of trust:** codebase improvements > static analysis > prose rules > human review — "this forms an inverse pyramid: you want most of your effort at the top, least at the bottom." Human review is "the hardest to scale." (X48)
 - **Determinism for the mechanical, judgment for the agent.** "I try to extract out the deterministic parts and turn that into code and just leave only the parts that actually require judgment to the agent." (S6)
-- **Comments for agents are liabilities.** "the worst part about comments, though, is that they're not enforceable." (S7)
+- **Comments for agents are liabilities.** "the worst part about comments, though, is that they're not enforceable." (S7) pstack has "a /no-comments skill you can run to get rid of the comments" (X83) — "agents don’t need it" (X84).
+- **Unstructured text in the repo is a liability too.** "increasingly feel like most if not all of the unstructured text you have in your codebase is a liability" — run evals, "you may be surprised to see that it can hurt model performance"; "much better to make it obvious in code so no text is needed" (X81). The prompt I shared: replace AGENTS.md/skills/rules prose "with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window", and "Turn any recurring failure modes into tests or lints, not new prose." (X82)
+- **Good code by default is engineerable.** "It is definitely possible (although still difficult) to engineer a codebase in which agents write good code by default" (X79).
 - **No quick fixes.** "quick fixes considered harmful" (X1) — "agents change this calculus. sometimes you want it to fix the root cause instead even if it’s more invasive" (X50).
 - **Quality over throughput.** "throughput without quality is not a goal i aspire to." / "if you want to go fast, go deep first." (L10) "AIs may write most of the code, but you still decide what ships." (X20)
 - **Rewrites are back on the table** with good tests and verification: "if you have a good enough test suite and verification process, you can certainly pull it off" (X24, X25). Formal verification is exciting: "code review is solved" (X4); "we're entering a golden age of software testing and verification" (S7).
@@ -21,7 +23,8 @@ Newest view wins where a view has evolved.
 
 ## Evolving: "software factory"
 - Jan 2026: "this is what we must become. the factory must grow" (X31); "Coding may be dead, but engineering is needed more than ever." (X49)
-- Oct 2026 (latest): "I’ve never really liked the term software factory." — "So Michelin kitchen is the thing that I’ve sort of landed on" (S2), because factories don't evoke quality or craft.
+- Oct 2026: "I’ve never really liked the term software factory." — "So Michelin kitchen is the thing that I’ve sort of landed on" (S2), because factories don't evoke quality or craft.
+- Dec 2026 (latest): "centralized software factories are planned economies" — "bet on individual excellence instead" (X86); "the models will not need centralized factories" (X87). Coordination happens "the same way we did in the past, by communicating" (X88).
 
 ## React & the compiler
 - **Use the compiler (and its linter).** v1.0 is "fully production-ready" (L11); "We strongly recommend everyone use the linter today." (L9)
@@ -52,4 +55,13 @@ Newest view wins where a view has evolved.
 - **Skill changes need evals, unless it's just stale content.** "if it’s updating something that’s stale it’s fine, otherwise i will make it run an eval first" (X55).
 - **Formal methods: bullish, with a layer cake.** I pointed back to this in November: "while i'm quite bullish on formal methods, i think it's worth tempering expectations" — formal methods "cannot guarantee your code is bug free, only that it matches the spec under certain assumptions, and the specs come from what people want, not math." Near-term you still layer "constraints and guardrails (types, lint rules, api design, refactoring), empirical verification (tests, evals, real usage), and formal verification for the parts that really need it." (X67, X68) I like expect tests (X64).
 - **I'm daily-driving Gemini Neon in Cursor** — "it's a good model" (X57), with Opus as a reviewer (X58). "we do love working on grok bot, but cursor isn't going anywhere!" (X56).
-- **Garden your codebase.** "it’s a good day to do some gardening of your codebase!" (X59)
+- **Garden your codebase.** "it’s a good day to do some gardening of your codebase!" (X59) In December I shipped samwise, a bot that sets you up "with a regular routine to make your codebase more deterministic, verifiable, and token efficient for agents", using pstack under the hood (X85).
+
+## Agents, craft, and rewrites (Dec 2026)
+- **Say "empirically".** "it’s kind of a cheat code to sprinkle in “empirical(ly)” into your prompts" — "be empirical", "prove empirically" (X72).
+- **Learn new words — you can only ask for what you can imagine.** Coyote time, hitstop, optimistic UI, progressive disclosure, liveness, linearizability, vacuously true… (X80); pstack's /reframe helps.
+- **Agents free up time for the backlog, not the lack of one.** "software takes work to build and maintain my guy" / "even before agents i could think of a hundred things to work on but didn’t have the time for. now i do" (X77). "have some imagination!" — perf, refactoring, bug fixes, evals, "a new compiler and static analysis tool im working on", "creating a new programming language" (X76).
+- **We rewrote Cursor from scratch.** "it took roughly 6 weeks from inception to full parity", with the team jumping in via multiplayer Projects (X73) — the rewrite argument from X24/X25 in practice.
+- **Managing agents is management.** "you can learn a lot about managing agents by reading High Output Management" (X74).
+- **Sweat the details.** GTA 6 is "proof that there is no substitute for giving a damn and sweating the details especially in a world where anyone can build" (X78).
+- **Grok Bot as building blocks.** "the team is a big fan of the idea of building blocks so you can build the bot team of your dreams" (X89); "ask your bot to convert your routines to event based ones so it only wakes when it needs to!" (X93).
