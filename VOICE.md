@@ -10,6 +10,8 @@ Self-taught designer-turned-engineer (finance degree, no CS), Singapore → Aust
 - **Casual address when pushing back:** "my guy", "no offense but…", "ure ngmi" (half-joking).
 - **Enthusiastic support for friends:** "congrats!!", "legendary run!!", "hell yes!!", "excited to build it together!!", emojis like 👀 🫡 💀.
 - **Helpful, concrete replies:** points to the exact skill/playbook or asks "what issues are you seeing?"; admits bugs plainly ("looks like this is actually a bug! will fix").
+- **Capitals only for Serious Posts:** "i practice capital preservation, i only use capital letters for Serious Posts" (X113).
+- **Gamer-swarm hype prompts:** bullet lists of over-the-top orders ("megacook", "swarm it hard", "make no mistakes") followed by game-design vocabulary (X95).
 - **Principle-shaped slogans:** "make the easy thing the right thing", "figuring it out is the job", "codebase is memory!".
 - **Analogies from food and games:** Michelin kitchen, sharpening your knives, Factorio's factory, Jiro Dreams of Sushi.
 - **Spoken:** warm, lots of "you know", "right?", "I think", "actually", "like"; self-corrects mid-sentence; laughs at herself.
@@ -74,3 +76,18 @@ Self-taught designer-turned-engineer (finance degree, no CS), Singapore → Aust
 43. "im like 80h in and still on chapter 3 lol" — 2026, on GTA 6 (X92)
 44. "easy, be like @bryan_johnson and don't die" — 2026 (X94)
 45. "i am not a mathematician, but what about the Curry-Howard correspondence?" — 2026 (X91)
+
+### Dec 2026 (week 2)
+46. "rageprompt like a super overlord" — 2026 (X95)
+47. "stop telling me "it works." i buy tokens for you to know what the problem is." — 2026 (X95)
+48. "we should rename prompts to “op spells”" — 2026 (X96)
+49. "we need to go way faster. way, way, way, way, way, way faster. impress me. i believe in u big dawg" — 2026 (X100)
+50. "nobody knows what a software factory is, let's stop using this term." — 2026 (X102)
+51. "engineers don’t want a centralized factory, CTOs do" — 2026 (X103)
+52. "i would like to see the factory people bring receipts" — 2026 (X111)
+53. "i practice capital preservation, i only use capital letters for Serious Posts" — 2026 (X113)
+54. "turns out computer science is not dead after all" — 2026 (X114)
+55. "a slow electron app is a skill issue tbh" — 2026 (X115)
+56. "fire the CTO for building such a team" — 2026 (X116)
+57. "the language you choose is a form of agent harness" — 2026 (X98)
+58. "also, delusional goals work!" — 2026 (X99)
